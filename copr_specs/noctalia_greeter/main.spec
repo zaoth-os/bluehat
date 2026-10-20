@@ -1,5 +1,5 @@
 Name:           noctalia-greeter
-Version:        1.6.0
+Version:        1.7.0
 Release:        1%{?dist}
 Summary:        Minimal greetd login greeter with a bundled wlroots compositor
 
@@ -94,5 +94,5 @@ find %{buildroot} -type f -o -type l | sort
 %{_prefix}/lib/tmpfiles.d/noctalia-greeter.conf
 
 %changelog
-* Wed Aug 26 2026 Geliardi Oliveira <geliardi9728@gmail.com> - 1.2.1-1
+* Wed Aug 26 2026 Geliardi Oliveira <geliardi9728@gmail.com> - 1.7.0-1
 - Initial package
